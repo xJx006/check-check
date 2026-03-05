@@ -1,2 +1,31 @@
-# check-check
-check  everything in everyday
+# Daka Python App
+
+一个使用 Python + Tkinter 编写的 macOS 打卡应用：
+
+- 上半部分：打卡事件（可自由添加、删除、按日期勾选）
+- 下半部分：日记编辑（自动保存）
+- 数据本地持久化：`~/Library/Application Support/DakaPython/records.json`
+- 可查看历史记录并切换到任意历史日期
+
+## 运行
+
+```bash
+cd /Users/x/Desktop/daka
+python3 app.py
+```
+
+## 功能说明
+
+1. 事件管理
+- 在上半部分输入事件并点击“添加事件”
+- 每个事件可打勾/取消，状态按日期保存
+- 可删除事件（会同时移除历史记录中的该事件状态）
+
+2. 历史记录
+- 右侧“历史记录”显示已有记录的日期
+- 点击历史日期后，可查看当天打卡与日记
+- 顶部可通过“前一天/后一天/今天/跳转日期”快速切换日期
+
+3. 日记
+- 下半部分文本框为当前日期日记
+- 输入后自动保存，也可点击“立即保存”
